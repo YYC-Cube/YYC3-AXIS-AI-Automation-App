@@ -1,0 +1,54 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;600&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --color-base: #080D18;
+  --color-panel: #101827;
+  --color-card: #151F30;
+  --color-elevated: #1B273A;
+  --color-ink: #F5F7FF;
+  --color-muted: #9AA8BA;
+  --color-line: #243148;
+  --color-signal: #00D9FF;
+  --color-mint: #39F5A3;
+  --color-violet: #b48aff;
+  --font-sans: 'Inter', 'Noto Sans Arabic', sans-serif;
+  --font-display: 'Space Grotesk', 'Noto Sans Arabic', sans-serif;
+  --animate-orb: orb 8s ease-in-out infinite;
+  --animate-wave: wave 800ms ease-in-out infinite alternate;
+}
+
+@keyframes orb {
+  50% { transform: translateY(-5px); }
+}
+
+@keyframes wave {
+  from { transform: scaleY(.35); }
+  to { transform: scaleY(1); }
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+  body { @apply bg-[#050812] text-ink font-sans text-sm; }
+  :root { color-scheme: dark; }
+  button:not(:disabled) { cursor: pointer; }
+
+  :where(a, button, input, select, textarea, summary, [role='button'], [role='tab']):focus-visible {
+    outline: 2px solid currentColor;
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      scroll-behavior: auto !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
