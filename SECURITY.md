@@ -33,11 +33,9 @@ Please include / 请包含：
 
 AXIS is local-first by design; these invariants should be preserved in every change / AXIS 以本地优先为核心设计，任何变更都必须保持以下不变量：
 
-- No accounts, payments, tracking, or network uploads — audio, metadata and history stay in the browser / 无账号、付费、追踪或上传，数据留在浏览器
-- Strict Content-Security-Policy in production: same-origin scripts only, no plugins, `no-referrer` / 生产构建强制严格 CSP
-- Import size limits; covers restricted to small PNG/JPEG/WebP/GIF/AVIF (SVG rejected) / 导入尺寸限制与封面类型白名单
-- Control/bidi character stripping and length caps for all text input / 文本输入清洗与长度限制
-- Full validation of backups and theme files before use / 备份与主题文件全量校验
+- No accounts, payments, tracking, or network uploads — the app is a local UI prototype and no data leaves the browser / 无账号、付费、追踪或上传，数据留在浏览器
+- All automation capabilities are simulated (Simulation mode); no real device or system APIs are ever invoked / 所有自动化能力均为模拟展示，不调用真实设备或系统接口
+- No third-party scripts or analytics are introduced in the build / 构建中不引入第三方脚本或分析组件
 
 ## Scope / 范围
 
