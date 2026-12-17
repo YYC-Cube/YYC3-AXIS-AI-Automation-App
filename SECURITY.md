@@ -13,8 +13,8 @@
 Instead, report privately:
 
 - Email: [admin@0379.email](mailto:admin@0379.email)
-- Subject prefix: `[SECURITY] YYC3-Music-Player-APP`
-- 请在邮件主题中包含 `[SECURITY] YYC3-Music-Player-APP` 前缀。
+- Subject prefix: `[SECURITY] YYC3-AXIS-AI-Automation-App`
+- 请在邮件主题中包含 `[SECURITY] YYC3-AXIS-AI-Automation-App` 前缀。
 
 Please include / 请包含：
 
