@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-65%25-green)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 AXIS 是一个「智能自动化助手」移动端高保真交互原型（Simulation Mode），基于 React 19 + Vite 8 + Tailwind CSS 4 构建。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
