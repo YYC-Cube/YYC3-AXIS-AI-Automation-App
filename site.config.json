@@ -1,10 +1,15 @@
 {
-  "description": "Plan, confirm, and track everyday Android tasks with an AI assistant that coordinates specialized agents, verifies results, and supports voice commands.",
+  "description": "通过自然语言指令规划、确认并追踪日常任务的 AI 自动化助手。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "AXIS · YYC³ 智能自动化助手",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
